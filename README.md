@@ -4,7 +4,7 @@ Exploring a car insurance claims dataset to find groups of similar road accident
 
 > Unsupervised Learning Methods · BSc in Data Science, ISCTE · 2025/26 · Group project (Beatriz Teixeira, Inês Reis, Leonor Neves and Matilde Valadas)
 >
-> **My contribution:** _to be added_
+> **My contribution:** wrote most of the code: data preparation, outlier detection, PCA and clustering.
 
 ## Data
 909 accidents and 24 variables describing the incident (type, collision, severity, time, vehicles, injuries, witnesses, police report), the claim amounts (total, injury, property, vehicle), the insurance policy and policy holder, and the vehicle. A description of the variables is in [`docs/descricao_variaveis.pdf`](docs/descricao_variaveis.pdf).
